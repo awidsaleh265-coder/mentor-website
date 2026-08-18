@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+}
+
+
+/* Header */
+
+.header {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+
+#main-heading {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+
+.subtitle {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+.search-area {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+.search-input {
+    width: 350px;
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+
+.explore-btn {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}
+
+
+.explore-btn:hover {
+    background-color: #444;
+}
+
+
+/* Mentors section */
+
+.mentors-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+
+.mentors-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+/* IMPORTANT: CSS GRID */
+
+.cards-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+
+/* Mentor Card */
+
+.mentor-card {
+    background-color: white;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 16px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    padding: 18px;
+}
+
+
+.mentor-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+}
+
+
+.mentor-card h3 {
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+
+.job-title {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+
+.company {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+
+.rating {
+    margin-bottom: 18px;
+}
+
+
+.card-bottom {
+    border-top: 1px solid #eee;
+
+    padding-top: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.price {
+    font-weight: bold;
+}
+
+
+.book-btn {
+    padding: 10px 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #222;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+.book-btn:hover {
+    background-color: #444;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    background-color: #222;
+
+    color: white;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    #main-heading {
+        font-size: 32px;
+    }
+
+
+    .search-area {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .search-input {
+        width: 100%;
+        max-width: 350px;
+    }
+
+
+    .explore-btn {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
